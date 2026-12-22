@@ -1,0 +1,16 @@
+# Sanal ortam (requirements.txt ile yeniden kurulur)
+.venv/
+venv/
+
+# Python ve Jupyter geçici dosyaları
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Repoya konmayacak dosyalar
+*.zip
+*Colab.pdf
+Apriori_Uygulama_Sorusu.pdf

@@ -1,0 +1,232 @@
+﻿Kural (X ⇒ Y),support,confidence,lift
+"Diğer sebzeler, Narenciye  ⇒  Kök sebzeler",0.01,0.359,3.3
+"Diğer sebzeler, Yoğurt  ⇒  Krem şanti/ekşi krema",0.01,0.234,3.27
+"Diğer sebzeler, Tropikal meyve  ⇒  Kök sebzeler",0.012,0.343,3.14
+Dana eti  ⇒  Kök sebzeler,0.017,0.331,3.04
+"Kök sebzeler, Narenciye  ⇒  Diğer sebzeler",0.01,0.586,3.03
+"Kök sebzeler, Tropikal meyve  ⇒  Diğer sebzeler",0.012,0.585,3.02
+"Diğer sebzeler, Tam yağlı süt  ⇒  Kök sebzeler",0.023,0.31,2.84
+"Kök sebzeler  ⇒  Diğer sebzeler, Tam yağlı süt",0.023,0.213,2.84
+"Tereyağı  ⇒  Diğer sebzeler, Tam yağlı süt",0.011,0.207,2.77
+"Lor, Tam yağlı süt  ⇒  Yoğurt",0.01,0.385,2.76
+"Krem şanti/ekşi krema  ⇒  Diğer sebzeler, Tam yağlı süt",0.015,0.204,2.73
+"Diğer sebzeler, Yoğurt  ⇒  Kök sebzeler",0.013,0.297,2.73
+"Diğer sebzeler, Yoğurt  ⇒  Tropikal meyve",0.012,0.283,2.7
+"Diğer sebzeler, Kök sebzeler  ⇒  Narenciye",0.01,0.219,2.64
+"Diğer sebzeler, Sandviç ekmeği  ⇒  Kök sebzeler",0.012,0.286,2.63
+"Tam yağlı süt, Tropikal meyve  ⇒  Kök sebzeler",0.012,0.284,2.6
+"Kök sebzeler, Sandviç ekmeği  ⇒  Diğer sebzeler",0.012,0.502,2.59
+"Kök sebzeler, Yoğurt  ⇒  Diğer sebzeler",0.013,0.5,2.58
+"Tam yağlı süt, Yoğurt  ⇒  Tropikal meyve",0.015,0.27,2.58
+Elma/armut  ⇒  Tropikal meyve,0.02,0.27,2.57
+"Tam yağlı süt, Tropikal meyve  ⇒  Yoğurt",0.015,0.358,2.57
+"Krem şanti/ekşi krema, Yoğurt  ⇒  Diğer sebzeler",0.01,0.49,2.53
+"Diğer sebzeler, Krem şanti/ekşi krema  ⇒  Yoğurt",0.01,0.352,2.52
+"Diğer sebzeler, Kök sebzeler  ⇒  Tropikal meyve",0.012,0.26,2.47
+"Diğer sebzeler, Tropikal meyve  ⇒  Yoğurt",0.012,0.343,2.46
+"Kök sebzeler, Tam yağlı süt  ⇒  Diğer sebzeler",0.023,0.474,2.45
+"Krem şanti/ekşi krema, Tam yağlı süt  ⇒  Yoğurt",0.011,0.338,2.42
+"Narenciye, Tam yağlı süt  ⇒  Yoğurt",0.01,0.337,2.41
+"Tam yağlı süt, Yoğurt  ⇒  Kök sebzeler",0.015,0.26,2.38
+Soğan  ⇒  Diğer sebzeler,0.014,0.459,2.37
+"Domuz eti, Tam yağlı süt  ⇒  Diğer sebzeler",0.01,0.459,2.37
+"Krem şanti/ekşi krema, Tam yağlı süt  ⇒  Diğer sebzeler",0.015,0.454,2.35
+"Kök sebzeler, Tam yağlı süt  ⇒  Tropikal meyve",0.012,0.245,2.34
+Tavuk  ⇒  Kök sebzeler,0.011,0.254,2.33
+Lor  ⇒  Yoğurt,0.017,0.324,2.33
+"Elma/armut, Tam yağlı süt  ⇒  Diğer sebzeler",0.014,0.449,2.32
+Narenciye  ⇒  Tropikal meyve,0.02,0.241,2.29
+Orman meyvesi  ⇒  Yoğurt,0.011,0.318,2.28
+"Lor, Yoğurt  ⇒  Tam yağlı süt",0.01,0.582,2.28
+Diğer sebzeler  ⇒  Kök sebzeler,0.047,0.245,2.25
+Kök sebzeler  ⇒  Diğer sebzeler,0.047,0.435,2.25
+"Diğer sebzeler, Tereyağı  ⇒  Tam yağlı süt",0.011,0.574,2.24
+Krem peynir  ⇒  Yoğurt,0.012,0.313,2.24
+"Kök sebzeler, Tropikal meyve  ⇒  Tam yağlı süt",0.012,0.57,2.23
+Dondurulmuş sebze  ⇒  Kök sebzeler,0.012,0.241,2.21
+"Narenciye, Tam yağlı süt  ⇒  Diğer sebzeler",0.013,0.427,2.21
+"Kök sebzeler, Yoğurt  ⇒  Tam yağlı süt",0.015,0.563,2.2
+Krem şanti/ekşi krema  ⇒  Kök sebzeler,0.017,0.238,2.19
+"Diğer sebzeler, Tam yağlı süt  ⇒  Tropikal meyve",0.017,0.228,2.18
+"Tropikal meyve, Yoğurt  ⇒  Diğer sebzeler",0.012,0.42,2.17
+Domuz eti  ⇒  Kök sebzeler,0.014,0.236,2.17
+"Diğer sebzeler, Yumurta  ⇒  Tam yağlı süt",0.012,0.553,2.16
+Tavuk  ⇒  Diğer sebzeler,0.018,0.417,2.16
+"Tam yağlı süt, Tereyağı  ⇒  Diğer sebzeler",0.011,0.417,2.15
+Kıyma  ⇒  Diğer sebzeler,0.014,0.416,2.15
+Tereyağı  ⇒  Kök sebzeler,0.013,0.233,2.14
+"Diğer sebzeler, Tam yağlı süt  ⇒  Yoğurt",0.022,0.298,2.13
+"Kök sebzeler, Tam yağlı süt  ⇒  Yoğurt",0.015,0.297,2.13
+"Tam yağlı süt, Yumurta  ⇒  Diğer sebzeler",0.012,0.41,2.12
+"Tam yağlı süt, Tropikal meyve  ⇒  Diğer sebzeler",0.017,0.404,2.09
+Krem şanti/ekşi krema  ⇒  Diğer sebzeler,0.029,0.403,2.08
+Krem şanti/ekşi krema  ⇒  Yoğurt,0.021,0.289,2.07
+Yumurta  ⇒  Kök sebzeler,0.014,0.226,2.07
+"Sandviç ekmeği, Tam yağlı süt  ⇒  Kök sebzeler",0.013,0.224,2.06
+"Tam yağlı süt, Yoğurt  ⇒  Diğer sebzeler",0.022,0.397,2.05
+"Krem şanti/ekşi krema, Yoğurt  ⇒  Tam yağlı süt",0.011,0.525,2.05
+"Kök sebzeler, Sandviç ekmeği  ⇒  Tam yağlı süt",0.013,0.523,2.05
+"Meyve/sebze suyu, Tam yağlı süt  ⇒  Diğer sebzeler",0.01,0.393,2.03
+"Diğer sebzeler, Elma/armut  ⇒  Tam yağlı süt",0.014,0.518,2.03
+"Tropikal meyve, Yoğurt  ⇒  Tam yağlı süt",0.015,0.517,2.02
+"Diğer sebzeler, Yoğurt  ⇒  Tam yağlı süt",0.022,0.513,2.01
+Tropikal meyve  ⇒  Yoğurt,0.029,0.279,2.0
+Yoğurt  ⇒  Tropikal meyve,0.029,0.21,2.0
+"Diğer sebzeler, Krem şanti/ekşi krema  ⇒  Tam yağlı süt",0.015,0.507,1.98
+"Sandviç ekmeği, Tam yağlı süt  ⇒  Yoğurt",0.016,0.275,1.97
+Narenciye  ⇒  Kök sebzeler,0.018,0.214,1.96
+"Diğer sebzeler, Kök sebzeler  ⇒  Yoğurt",0.013,0.273,1.95
+"Diğer sebzeler, Meyve/sebze suyu  ⇒  Tam yağlı süt",0.01,0.498,1.95
+Tereyağı  ⇒  Tam yağlı süt,0.028,0.497,1.95
+Dana eti  ⇒  Diğer sebzeler,0.02,0.376,1.94
+Domuz eti  ⇒  Diğer sebzeler,0.022,0.376,1.94
+"Diğer sebzeler, Sandviç ekmeği  ⇒  Yoğurt",0.011,0.27,1.93
+Lor  ⇒  Tam yağlı süt,0.026,0.49,1.92
+Ayran  ⇒  Diğer sebzeler,0.01,0.371,1.92
+"Diğer sebzeler, Kök sebzeler  ⇒  Tam yağlı süt",0.023,0.489,1.91
+Dondurulmuş sebze  ⇒  Diğer sebzeler,0.018,0.37,1.91
+Tereyağı  ⇒  Yoğurt,0.015,0.264,1.89
+Elma/armut  ⇒  Kök sebzeler,0.016,0.206,1.89
+Narenciye  ⇒  Yoğurt,0.022,0.262,1.88
+"Gazlı içecek, Tam yağlı süt  ⇒  Yoğurt",0.01,0.261,1.87
+Lor  ⇒  Kök sebzeler,0.011,0.204,1.87
+Tereyağı  ⇒  Diğer sebzeler,0.02,0.361,1.87
+"Diğer sebzeler, Tropikal meyve  ⇒  Tam yağlı süt",0.017,0.476,1.86
+"Narenciye, Yoğurt  ⇒  Tam yağlı süt",0.01,0.474,1.86
+Meyve/sebze suyu  ⇒  Yoğurt,0.019,0.259,1.86
+Yumurta  ⇒  Tam yağlı süt,0.03,0.473,1.85
+Dondurulmuş sebze  ⇒  Yoğurt,0.012,0.258,1.85
+Tropikal meyve  ⇒  Kök sebzeler,0.021,0.201,1.84
+"Diğer sebzeler, Domuz eti  ⇒  Tam yağlı süt",0.01,0.469,1.84
+"Diğer sebzeler, Hamur işi  ⇒  Tam yağlı süt",0.011,0.468,1.83
+Yumurta  ⇒  Diğer sebzeler,0.022,0.351,1.81
+Narenciye  ⇒  Diğer sebzeler,0.029,0.349,1.8
+"Gazlı içecek, Tam yağlı süt  ⇒  Diğer sebzeler",0.014,0.348,1.8
+Krem peynir  ⇒  Diğer sebzeler,0.014,0.346,1.79
+Elma/armut  ⇒  Diğer sebzeler,0.026,0.345,1.79
+Sosis (frankfurter)  ⇒  Sandviç ekmeği,0.019,0.326,1.77
+"Sandviç ekmeği, Yoğurt  ⇒  Tam yağlı süt",0.016,0.453,1.77
+Sucuk/sosis  ⇒  Sandviç ekmeği,0.031,0.326,1.77
+Tropikal meyve  ⇒  Diğer sebzeler,0.036,0.342,1.77
+"Diğer sebzeler, Narenciye  ⇒  Tam yağlı süt",0.013,0.451,1.76
+Krem şanti/ekşi krema  ⇒  Tam yağlı süt,0.032,0.45,1.76
+"Sucuk/sosis, Tam yağlı süt  ⇒  Diğer sebzeler",0.01,0.34,1.76
+Kök sebzeler  ⇒  Tam yağlı süt,0.049,0.449,1.76
+"Sandviç ekmeği, Tropikal meyve  ⇒  Tam yağlı süt",0.011,0.446,1.75
+Margarin  ⇒  Yoğurt,0.014,0.243,1.74
+Margarin  ⇒  Diğer sebzeler,0.02,0.337,1.74
+Toz şeker  ⇒  Tam yağlı süt,0.015,0.444,1.74
+Kıyma  ⇒  Tam yağlı süt,0.015,0.443,1.74
+"Sandviç ekmeği, Yoğurt  ⇒  Diğer sebzeler",0.011,0.334,1.73
+Jambon  ⇒  Tam yağlı süt,0.011,0.441,1.73
+Dilim peynir  ⇒  Tam yağlı süt,0.011,0.44,1.72
+Elma/armut  ⇒  Yoğurt,0.018,0.238,1.71
+"Diğer sebzeler, Şişe su  ⇒  Tam yağlı süt",0.011,0.434,1.7
+Kök sebzeler  ⇒  Yoğurt,0.026,0.237,1.7
+Beyaz ekmek  ⇒  Diğer sebzeler,0.014,0.326,1.69
+Peçete  ⇒  Yoğurt,0.012,0.235,1.68
+Lor  ⇒  Diğer sebzeler,0.017,0.323,1.67
+"Diğer sebzeler, Gazlı içecek  ⇒  Tam yağlı süt",0.014,0.425,1.67
+Dondurulmuş sebze  ⇒  Tam yağlı süt,0.02,0.425,1.66
+Toz şeker  ⇒  Diğer sebzeler,0.011,0.318,1.65
+"Diğer sebzeler, Sandviç ekmeği  ⇒  Tam yağlı süt",0.018,0.42,1.64
+"Hamur işi, Tam yağlı süt  ⇒  Diğer sebzeler",0.011,0.318,1.64
+"Sandviç ekmeği, Tam yağlı süt  ⇒  Diğer sebzeler",0.018,0.316,1.63
+Krem peynir  ⇒  Tam yağlı süt,0.016,0.415,1.63
+Ayran  ⇒  Tam yağlı süt,0.012,0.415,1.62
+"Tam yağlı süt, Şişe su  ⇒  Diğer sebzeler",0.011,0.314,1.62
+Yumurta  ⇒  Yoğurt,0.014,0.226,1.62
+Margarin  ⇒  Tam yağlı süt,0.024,0.413,1.62
+Tatlı  ⇒  Diğer sebzeler,0.012,0.312,1.61
+Yoğurt  ⇒  Diğer sebzeler,0.043,0.311,1.61
+Diğer sebzeler  ⇒  Yoğurt,0.043,0.224,1.61
+Sert peynir  ⇒  Tam yağlı süt,0.01,0.411,1.61
+Kepekli ekmek  ⇒  Yoğurt,0.015,0.224,1.61
+Tavuk  ⇒  Tam yağlı süt,0.018,0.41,1.6
+Dana eti  ⇒  Yoğurt,0.012,0.223,1.6
+Orman meyvesi  ⇒  Diğer sebzeler,0.01,0.309,1.6
+Beyaz ekmek  ⇒  Tam yağlı süt,0.017,0.406,1.59
+Dana eti  ⇒  Tam yağlı süt,0.021,0.405,1.59
+Tropikal meyve  ⇒  Tam yağlı süt,0.042,0.403,1.58
+Sıvı yağ  ⇒  Tam yağlı süt,0.011,0.402,1.57
+Yoğurt  ⇒  Tam yağlı süt,0.056,0.402,1.57
+Tam yağlı süt  ⇒  Yoğurt,0.056,0.219,1.57
+Çikolata  ⇒  Gazlı içecek,0.014,0.273,1.56
+Elma/armut  ⇒  Tam yağlı süt,0.03,0.398,1.56
+Soğan  ⇒  Tam yağlı süt,0.012,0.39,1.53
+Hijyen ürünü  ⇒  Tam yağlı süt,0.013,0.389,1.52
+Kepekli ekmek  ⇒  Tam yağlı süt,0.025,0.389,1.52
+Diğer sebzeler  ⇒  Tam yağlı süt,0.075,0.387,1.51
+Tam yağlı süt  ⇒  Diğer sebzeler,0.075,0.293,1.51
+"Tam yağlı süt, Yoğurt  ⇒  Sandviç ekmeği",0.016,0.278,1.51
+Domuz eti  ⇒  Tam yağlı süt,0.022,0.384,1.5
+Meyve/sebze suyu  ⇒  Diğer sebzeler,0.021,0.291,1.5
+Şişe su  ⇒  Gazlı içecek,0.029,0.262,1.5
+"Gazlı içecek, Yoğurt  ⇒  Tam yağlı süt",0.01,0.383,1.5
+Sucuk/sosis  ⇒  Yoğurt,0.02,0.209,1.5
+Kepekli ekmek  ⇒  Diğer sebzeler,0.019,0.288,1.49
+Şişe su  ⇒  Yoğurt,0.023,0.208,1.49
+Sucuk/sosis  ⇒  Gazlı içecek,0.024,0.259,1.48
+Sucuk/sosis  ⇒  Diğer sebzeler,0.027,0.287,1.48
+"Diğer sebzeler, Sucuk/sosis  ⇒  Tam yağlı süt",0.01,0.377,1.48
+Paketli unlu mamul  ⇒  Diğer sebzeler,0.011,0.285,1.47
+Peçete  ⇒  Tam yağlı süt,0.02,0.377,1.47
+Tuzlu atıştırmalık  ⇒  Diğer sebzeler,0.011,0.285,1.47
+Hamur işi  ⇒  Tam yağlı süt,0.033,0.374,1.46
+Meyve/sebze suyu  ⇒  Gazlı içecek,0.018,0.255,1.46
+Tatlı  ⇒  Tam yağlı süt,0.014,0.37,1.45
+Sosis (frankfurter)  ⇒  Diğer sebzeler,0.016,0.279,1.44
+Narenciye  ⇒  Tam yağlı süt,0.031,0.369,1.44
+Meyve/sebze suyu  ⇒  Tam yağlı süt,0.027,0.368,1.44
+"Diğer sebzeler, Yoğurt  ⇒  Sandviç ekmeği",0.011,0.265,1.44
+Alışveriş poşeti  ⇒  Gazlı içecek,0.025,0.25,1.43
+Peçete  ⇒  Diğer sebzeler,0.014,0.276,1.43
+Paketli unlu mamul  ⇒  Tam yağlı süt,0.014,0.361,1.41
+"Kök sebzeler, Tam yağlı süt  ⇒  Sandviç ekmeği",0.013,0.26,1.41
+Dana eti  ⇒  Sandviç ekmeği,0.014,0.26,1.41
+"Tam yağlı süt, Tropikal meyve  ⇒  Sandviç ekmeği",0.011,0.26,1.41
+"Diğer sebzeler, Kök sebzeler  ⇒  Sandviç ekmeği",0.012,0.258,1.4
+Beyaz ekmek  ⇒  Gazlı içecek,0.01,0.244,1.4
+Orman meyvesi  ⇒  Tam yağlı süt,0.012,0.355,1.39
+Margarin  ⇒  Sandviç ekmeği,0.015,0.252,1.37
+Sosis (frankfurter)  ⇒  Tam yağlı süt,0.021,0.348,1.36
+Hamur işi  ⇒  Gazlı içecek,0.021,0.237,1.36
+Gofret  ⇒  Diğer sebzeler,0.01,0.262,1.35
+Gazete  ⇒  Sandviç ekmeği,0.02,0.247,1.34
+Yumurta  ⇒  Sandviç ekmeği,0.016,0.247,1.34
+Gazete  ⇒  Tam yağlı süt,0.027,0.343,1.34
+Yoğurt  ⇒  Sandviç ekmeği,0.034,0.246,1.34
+Çikolata  ⇒  Diğer sebzeler,0.013,0.256,1.32
+Tereyağı  ⇒  Sandviç ekmeği,0.013,0.242,1.32
+Çikolata  ⇒  Tam yağlı süt,0.017,0.336,1.32
+Peçete  ⇒  Gazlı içecek,0.012,0.229,1.31
+Hamur işi  ⇒  Diğer sebzeler,0.023,0.254,1.31
+"Diğer sebzeler, Tam yağlı süt  ⇒  Sandviç ekmeği",0.018,0.239,1.3
+Gofret  ⇒  Tam yağlı süt,0.013,0.331,1.29
+Çikolata  ⇒  Sandviç ekmeği,0.012,0.238,1.29
+Hamur işi  ⇒  Sandviç ekmeği,0.021,0.235,1.28
+Tropikal meyve  ⇒  Sandviç ekmeği,0.025,0.234,1.27
+Kahve  ⇒  Tam yağlı süt,0.019,0.322,1.26
+Gazete  ⇒  Diğer sebzeler,0.019,0.242,1.25
+Sucuk/sosis  ⇒  Tam yağlı süt,0.03,0.318,1.25
+Şişe su  ⇒  Tam yağlı süt,0.034,0.311,1.22
+Alışveriş poşeti  ⇒  Diğer sebzeler,0.023,0.235,1.22
+Peçete  ⇒  Sandviç ekmeği,0.012,0.223,1.21
+Kök sebzeler  ⇒  Sandviç ekmeği,0.024,0.223,1.21
+Şişe bira  ⇒  Gazlı içecek,0.017,0.211,1.21
+Sandviç ekmeği  ⇒  Tam yağlı süt,0.057,0.308,1.21
+Tam yağlı süt  ⇒  Sandviç ekmeği,0.057,0.222,1.21
+Sandviç ekmeği  ⇒  Diğer sebzeler,0.043,0.232,1.2
+Diğer sebzeler  ⇒  Sandviç ekmeği,0.043,0.22,1.2
+Gazlı içecek  ⇒  Sandviç ekmeği,0.038,0.22,1.2
+Sandviç ekmeği  ⇒  Gazlı içecek,0.038,0.208,1.2
+Kahve  ⇒  Diğer sebzeler,0.013,0.231,1.19
+Şişe su  ⇒  Sandviç ekmeği,0.024,0.219,1.19
+Domuz eti  ⇒  Gazlı içecek,0.012,0.206,1.18
+Şişe su  ⇒  Diğer sebzeler,0.025,0.224,1.16
+Tuzlu atıştırmalık  ⇒  Tam yağlı süt,0.011,0.296,1.16
+Dondurulmuş sebze  ⇒  Sandviç ekmeği,0.01,0.211,1.15
+Krem şanti/ekşi krema  ⇒  Sandviç ekmeği,0.015,0.204,1.11
+Narenciye  ⇒  Sandviç ekmeği,0.017,0.203,1.1
+Meyve/sebze suyu  ⇒  Sandviç ekmeği,0.015,0.201,1.09
+Şişe bira  ⇒  Diğer sebzeler,0.016,0.201,1.04
